@@ -1,0 +1,4 @@
+com\taskly\demo\service\TaskService.class
+com\taskly\demo\model\Task.class
+com\taskly\demo\TasklyApplication.class
+com\taskly\demo\controller\TaskController.class
